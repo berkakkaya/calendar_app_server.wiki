@@ -10,3 +10,4 @@ altında bölümlendirilmiştir. Bu bölümlere sağ taraftaki bölmeden ulaşab
 # Wiki Sayfaları
 
 - [Proje Mimarisi ve Sunucu Kurulumu](https://github.com/berkakkaya/calendar_app_server/wiki/Proje-Mimarisi-ve-Sunucu-Kurulumu)
+- [API Dokümantasyonu](https://github.com/berkakkaya/calendar_app_server/wiki/API-Dok%C3%BCmantasyonu)
