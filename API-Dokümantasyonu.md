@@ -66,3 +66,10 @@ Bu erişim noktası, bir erişim anahtarı ve bir yenileme anahtarı döndürür
   "refresh_token": "dskjfdsjfdskjkfdj..."
 }
 ```
+
+## POST /token
+
+**Bu erişim noktasını kullanmak için oturum açılmalıdır.**
+
+### Açıklama
+Bu erişim noktası kullanıcıya yeni bir erişim anahtarı oluşturur.
