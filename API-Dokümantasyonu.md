@@ -5,6 +5,8 @@ API dokümantasyon sayfasına hoş geldiniz. Göz atmaya başlamadan önce size 
 - Parametre gerektiren yerlere veriyi JSON olarak sağlayın. Aksi taktirde büyük ihtimalle `400` koduyla bir dönüş alacaksınız.
 
 # Oturum Yönetimi
+Bu başlıktaki erişim noktaları, kullanıcının kayıt olup oturum açabilmesini sağlar. Ayrıca erişim anahtarının
+yönetilmesini sağlayan erişim noktası da içerir.
 
 ## POST /login
 
