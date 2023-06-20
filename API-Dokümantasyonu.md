@@ -12,25 +12,25 @@ yönetilmesini sağlayan erişim noktası da içerir.
 
 ## POST /login
 
-### Açıklama
+**Açıklama**
 
 Kullanıcının, sunucuda var olan hesabına giriş yapmasını sağlar.
 Bu erişim noktası, bir erişim anahtarı ve bir yenileme anahtarı döndürür.
 
-### Gerekli Parametreler
+**Gerekli Parametreler**
 - `email` (string): E-posta
 - `password` (string): Şifre
 
-### Döndürülen Veri
+**Döndürülen Veri**
 - `access_token` (string): Erişim Anahtarı
 - `refresh_token` (string): Yenileme anahtarı
 
-### Dönüş Kodları
+**Dönüş Kodları**
 - `200` - Kullanıcı oturum açtı.
 - `400` - Geçersiz istek.
 - `403` - Yanlış e-posta veya şifre.
 
-### Örnek Dönüş
+**Örnek Dönüş**
 
 ```json
 {
@@ -41,12 +41,12 @@ Bu erişim noktası, bir erişim anahtarı ve bir yenileme anahtarı döndürür
 
 ## POST /register
 
-### Açıklama
+**Açıklama**
 
 Kullanıcının sunucuya kayıt olmasını sağlar.
 Bu erişim noktası, bir erişim anahtarı ve bir yenileme anahtarı döndürür.
 
-### Gerekli Parametreler
+**Gerekli Parametreler**
 - `name` (string): Kullanıcının adı
 - `surname` (string): Kullanıcının soyadı
 - `email` (string): Kullanıcının e-postası
@@ -56,16 +56,16 @@ Bu erişim noktası, bir erişim anahtarı ve bir yenileme anahtarı döndürür
 - `phone` (string): Kullanıcının telefon numarası
 - `address` (string): Kullanıcının adresi
 
-### Döndürülen Veri
+**Döndürülen Veri**
 - `access_token` (string): Erişim Anahtarı
 - `refresh_token` (string): Yenileme anahtarı
 
-### Dönüş Kodları
+**Dönüş Kodları**
 - `200` - Kullanıcı başarıyla kayıt oldu.
 - `400` - Gerekli parametreler eksik.
 - `409` - Benzer e-postaya ve/veya şifreye sahip bir kullanıcı mevcut.
 
-### Örnek Dönüş
+**Örnek Dönüş**
 ```json
 {
   "access_token": "dsfhfhdsjdfs....",
@@ -75,21 +75,21 @@ Bu erişim noktası, bir erişim anahtarı ve bir yenileme anahtarı döndürür
 
 ## POST /token
 
-### Açıklama
+**Açıklama**
 Bu erişim noktası kullanıcıya yeni bir erişim anahtarı oluşturur.
 
-### Gerekli Header'lar
+**Gerekli Header'lar**
 - `Authorization`: Kullanıcının yenileme anahtarı (`Bearer` ön eki ile)
 
-### Döndürülen Veri
+**Döndürülen Veri**
 - `access_token` (string): Erişim Anahtarı
 
-### Dönüş Kodları
+**Dönüş Kodları**
 - `200` - Yeni bir erişim anahtarı başarıyla oluşturuldu.
 - `400` - `Authorization` header'ı yanlış belirtilmiş.
 - `401` - Geçersiz yenileme anahtarı
 
-### Örnek Dönüş
+**Örnek Dönüş**
 ```json
 {
   "access_token": "h38fhshdkjf843j..."
@@ -101,15 +101,15 @@ Bu alt başlıktaki erişim noktaları kullanıcı verilerini almakta kullanıla
 
 ## GET /users
 
-### Açıklama
+**Açıklama**
 Platformdaki bütün kullanıcıların bir listesini döndürür. Bu erişim noktasından veriler
 `GET /user` erişim noktasına kıyasla daha özet bir biçimde veri göndermektedir.
 
-### Gerekli Header'lar
+**Gerekli Header'lar**
 
 - `Authorization`: Erişim anahtarı (`Bearer` ön eki ile birlikte)
 
-### Döndürülen Veri
+**Döndürülen Veri**
 *Veriler bir liste içinde döner.*
 
 - `_id` (string): Kullanıcı ID'si
@@ -117,11 +117,11 @@ Platformdaki bütün kullanıcıların bir listesini döndürür. Bu erişim nok
 - `surname`: Kullanıcının soyadı
 - `username`: Kullanıcının kullanıcı adı
 
-### Dönüş Kodları
+**Dönüş Kodları**
 
 - `200`: Kullanıcı listesi başarıyla döndürüldü.
 
-### Örnek Dönüş
+**Örnek Dönüş**
 ```json
 [
   {
@@ -135,21 +135,21 @@ Platformdaki bütün kullanıcıların bir listesini döndürür. Bu erişim nok
 
 ## GET /user
 
-### Açıklama
+**Açıklama**
 
 Kullanıcının profilini döndürmeye yarar. Varsayılan olarak isteği gerçekleştiren kullanıcının
 bilgilerini döndürür, ama kullanıcı ID'si belirterek başkasının kullanıcı profilini de döndürebilmek
 mümkündür.
 
-### Gerekli Header'lar
+**Gerekli Header'lar**
 
 - `Authorization`: Erişim anahtarı (`Bearer` ön eki ile birlikte)
 
-### İsteğe Bağlı Parametreler
+**İsteğe Bağlı Parametreler**
 
 - `user_id` (string): Kullanıcı ID'si
 
-### Döndürülen Veri
+**Döndürülen Veri**
 
 - `_id` (string): Kullanıcı ID'si
 - `name` (string): Kullanıcının adı
@@ -160,13 +160,13 @@ mümkündür.
 - `phone` (string): Kullanıcının telefon numarası
 - `address` (string): Kullanıcının adresi
 
-### Dönüş Kodları
+**Dönüş Kodları**
 
 - `200` - Kullanıcının verisi başarıyla döndürüldü.
 - `400` - İstek JSON türünden değil.
 - `404` - Talep edilen kullanıcı bulunamadı.
 
-### Örnek Dönüş
+**Örnek Dönüş**
 ```json
 {
   "_id": "fshjhw4r2udn...",
@@ -189,17 +189,17 @@ silinebilmektedir.
 
 ## GET /events
 
-### Açıklama
+**Açıklama**
 
 Bu erişim noktası, şu kriterleri karşılayan etkinliklerin bir listesini döndürmektedir:
 - kullanıcının katılım sağladığı etkinlikler
 - henüz bitmemiş etkinlikler (gelecekteki veya şu an devam eden etkinlikler)
 
-### Gerekli Header'lar
+**Gerekli Header'lar**
 
 - `Authorization`: Erişim anahtarı (`Bearer` ön eki ile birlikte)
 
-### Döndürülen Veri
+**Döndürülen Veri**
 
 - `_id` (string): Etkinlik ID'si
 - `name` (string): Etkinlik adı
@@ -208,11 +208,11 @@ Bu erişim noktası, şu kriterleri karşılayan etkinliklerin bir listesini dö
 - `ends_at` (int): Etkinliğin bitiş zamanı (as timestamp)
 - `remind_at` (list<int>): Etkinlik bildirimleri ("etkinlikten ... dakika önce" cinsinden)
 
-### Dönüş Kodları
+**Dönüş Kodları**
 
 - `200` - Etkinlik listesi başarıyla döndürüldü.
 
-### Örnek Dönüş
+**Örnek Dönüş**
 
 ```json
 [
@@ -229,19 +229,19 @@ Bu erişim noktası, şu kriterleri karşılayan etkinliklerin bir listesini dö
 
 ## GET /event
 
-### Açıklama
+**Açıklama**
 
 Bu erişim noktası, parametre ile belirtilmiş etkinlik ID'sine sahip etkinliğin detaylarını döndürür.
 
-### Gerekli Header'lar
+**Gerekli Header'lar**
 
 - `Authorization`: Erişim anahtarı (`Bearer` ön eki ile birlikte)
 
-### Gerekli Parametreler
+**Gerekli Parametreler**
 
 - `_id` (string): Etkinlik ID'si
 
-### Dönüş Verisi
+**Dönüş Verisi**
 
 - `_id` (string): Etkinlik ID'si
 - `name` (string): Etkinlik adı
@@ -252,13 +252,13 @@ Bu erişim noktası, parametre ile belirtilmiş etkinlik ID'sine sahip etkinliğ
 - `ends_at` (int): Etkinliğin bitiş zamanı (as timestamp)
 - `remind_at` (list<int>): Etkinlik bildirimleri ("etkinlikten ... dakika önce" cinsinden)
 
-### Dönüş Kodları
+**Dönüş Kodları**
 
 - `200` - Etkinlik detayları başarıyla döndürüldü.
 - `400` - Geçersiz JSON verisi.
 - `404` - Talep edilen etkinlik bulunamadı.
 
-### Örnek Dönüş
+**Örnek Dönüş**
 
 ```json
 {
@@ -278,16 +278,16 @@ Bu erişim noktası, parametre ile belirtilmiş etkinlik ID'sine sahip etkinliğ
 
 ## POST /event
 
-### Açıklama
+**Açıklama**
 
 Bu erişim noktası, verilen parametreleri kullanarak isteği yapan kullanıcı adına bir etkinlik
 oluşturur.
 
-### Gerekli Header'lar
+**Gerekli Header'lar**
 
 - `Authorization`: Erişim anahtarı (`Bearer` ön eki ile birlikte)
 
-### Gerekli Parametreler
+**Gerekli Parametreler**
 
 - `name` (string): Etkinlik adı
 - `type` (string): Etkinlik türü
@@ -296,7 +296,7 @@ oluşturur.
 - `ends_at` (int): Etkinliğin bitiş zamanı (as timestamp)
 - `remind_at` (list<int>): Etkinlik bildirimleri ("etkinlikten ... dakika önce" cinsinden)
 
-### Dönüş Verisi
+**Dönüş Verisi**
 
 - `_id` (string): Etkinlik ID'si
 - `name` (string): Etkinlik adı
@@ -307,12 +307,12 @@ oluşturur.
 - `ends_at` (int): Etkinliğin bitiş zamanı (as timestamp)
 - `remind_at` (list<int>): Etkinlik bildirimleri ("etkinlikten ... dakika önce" cinsinden)
 
-### Dönüş Kodları
+**Dönüş Kodları**
 
 - `200` - Etkinlik listesi başarıyla oluşturuldu.
 - `400` - Geçersiz JSON verisi.
 
-### Örnek Dönüş
+**Örnek Dönüş**
 
 ```json
 {
@@ -332,16 +332,16 @@ oluşturur.
 
 ## PATCH /event
 
-### Açıklama
+**Açıklama**
 
 Bu erişim noktası, parametre ile verilen ID'ye sahip dokümanı bulur ve onun verisini parametre
 olarak verilen veriyle modifiye eder.
 
-### Gerekli Header'lar
+**Gerekli Header'lar**
 
 - `Authorization`: Erişim anahtarı (`Bearer` ön eki ile birlikte)
 
-### Gerekli Parametreler
+**Gerekli Parametreler**
 
 - `_id` (string): Etkinlik ID'si
 - `name` (string): Etkinlik adı
@@ -352,7 +352,7 @@ olarak verilen veriyle modifiye eder.
 - `ends_at` (int): Etkinliğin bitiş zamanı (as timestamp)
 - `remind_at` (list<int>): Etkinlik bildirimleri ("etkinlikten ... dakika önce" cinsinden)
 
-### Dönüş Kodları
+**Dönüş Kodları**
 
 - `200` - Etkinlik başarıyla düzenlendi.
 - `400` - Geçersiz JSON verisi.
@@ -361,18 +361,18 @@ olarak verilen veriyle modifiye eder.
 
 ## DELETE /event
 
-### Açıklama
+**Açıklama**
 
 Bu erişim noktası, parametre olarak verilen ID'ye sahip etkinliği bulur ve siler.
 
-### Gerekli Header'lar
+**Gerekli Header'lar**
 
 - `Authorization`: Erişim anahtarı (`Bearer` ön eki ile birlikte)
 
-### Gerekli Parametreler
+**Gerekli Parametreler**
 - `event_id` (string): Etkinlik ID'si
 
-### Dönüş Kodları
+**Dönüş Kodları**
 
 - `200` - Etkinlik başarıyla silindi.
 - `400` - Geçersiz JSON verisi.
