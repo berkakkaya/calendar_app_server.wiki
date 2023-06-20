@@ -1,0 +1,1 @@
+> Bu yazılımın mobil uygulamasına [buradan](https://github.com/berkakkaya/calendar_app) erişebilirsiniz.
