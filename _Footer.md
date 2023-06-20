@@ -1,3 +1,5 @@
+# Takvim Uygulaması
+
 *Bu yazılım GPL-3.0 altında lisanslanmıştır. Lisansa projenin kök dizinindeki `LICENSE.md` dosyasından ulaşabilirsiniz.*
 
 Proje takımı:
