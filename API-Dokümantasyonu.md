@@ -1,10 +1,11 @@
 # Giriş
 API dokümantasyonuna hoş geldiniz. Burada, beli başlı erişim noktalarının (endpoint) detaylarına
-ulaşabilirsiniz. Öncelikle şunu belirtmek istiyoruz:
+ulaşabilirsiniz. Öncelikle şunları belirtmek istiyoruz:
 
 - `Authorization` header'ı gereken yerlerde, erişim noktası açıklamalarında belirtilmese bile şu hata kodlarını alabilirsiniz:
   - `400` - `Authorization` header'ı belirtilmemişse veya boşsa
   - `401` - Geçersiz erişim veya yenileme anahtarı
+- Gerekli verileri JSON tipinde gönderiniz.
 
 # Oturum Yönetimi
 Bu başlıktaki erişim noktaları, kullanıcının kayıt olup oturum açabilmesini sağlar. Ayrıca erişim anahtarının
