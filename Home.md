@@ -11,3 +11,4 @@ altında bölümlendirilmiştir. Bu bölümlere sağ taraftaki bölmeden ulaşab
 
 - [Proje Mimarisi ve Sunucu Kurulumu](https://github.com/berkakkaya/calendar_app_server/wiki/Proje-Mimarisi-ve-Sunucu-Kurulumu)
 - [API Dokümantasyonu](https://github.com/berkakkaya/calendar_app_server/wiki/API-Dok%C3%BCmantasyonu)
+- [Veri Tabanı Şablonu](https://github.com/berkakkaya/calendar_app_server/wiki/Veri-Taban%C4%B1-%C5%9Eablonu)
