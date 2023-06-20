@@ -10,7 +10,7 @@ sunucu çözümünü kullanabilirsiniz. Sunucu yazılımı belirtilen iki veri t
 
 Projenin yapı diyagramı aşağıda verilmiştir:
 
-<img width="1100" alt="App Organization Scheme" src="https://github.com/berkakkaya/calendar_app_server/assets/31767631/bb780973-31bf-4cc0-abd9-2b2a185632d4">
+<img width="1000" alt="App Organization Scheme" src="https://github.com/berkakkaya/calendar_app_server/assets/31767631/3ba89581-8605-478b-912d-7d5b5df9b75c">
 
 # Sunucuyu Kurma ve Dağıtma (Deploying)
 
